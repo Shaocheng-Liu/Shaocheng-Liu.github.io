@@ -1,0 +1,256 @@
+<!DOCTYPE html>
+<html lang="en">
+  <head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1">
+    <meta name="author" content="Shaocheng Liu">
+    <meta
+      name="description"
+      content="Shaocheng Liu - M.Sc. student in Robotics, Cognition and Intelligence at Technical University of Munich. Research in robot learning, embodied AI, world models, imitation learning, reinforcement learning, and sim-to-real robot manipulation."
+    >
+    <title>Shaocheng Liu</title>
+    <link rel="stylesheet" href="stylesheet.css">
+  </head>
+
+  <body>
+    <!-- Based on the minimal academic homepage template by Jon Barron: https://jonbarron.info/ -->
+    <main class="page">
+      <nav class="topnav" aria-label="Main navigation">
+        <a href="#about">About</a>
+        <a href="#news">News</a>
+        <a href="#research">Research</a>
+        <a href="#projects">Projects</a>
+        <a href="#experience">Experience</a>
+        <a href="data/CV-Shaocheng-Liu.pdf">CV</a>
+      </nav>
+
+      <header id="about" class="intro">
+        <section class="intro-copy" aria-labelledby="page-title">
+          <p class="eyebrow">Robot Learning &middot; Embodied AI &middot; 26/27 Fall PhD Applications</p>
+          <h1 id="page-title">Shaocheng Liu</h1>
+          <p class="subtitle">
+            M.Sc. student in Robotics, Cognition and Intelligence at Technical University of Munich
+          </p>
+          <p class="focus-line">
+            Robot learning, world models, cross-embodiment manipulation, collective imitation learning,
+            sim-to-real transfer, and action-constrained RL.
+          </p>
+          <p class="profile-links">
+            <a href="mailto:shaocheng.liu@tum.de">Email</a> /
+            <a href="data/CV-Shaocheng-Liu.pdf">CV</a> /
+            <!-- TODO: Replace with the final LinkedIn profile URL. -->
+            <a href="https://www.linkedin.com/in/shaocheng-liu-018245254">LinkedIn</a> /
+            <!-- TODO: Replace with the final GitHub profile URL. -->
+            <a href="#">GitHub</a>
+            <!-- TODO: Add Google Scholar when available. -->
+          </p>
+        </section>
+        <aside class="portrait-wrap" aria-label="Profile photo">
+          <!-- TODO: Replace images/profile-placeholder.svg with a personal headshot. -->
+          <img class="portrait" src="images/2c .jpg" alt="Portrait placeholder for Shaocheng Liu">
+        </aside>
+      </header>
+
+      <section class="section bio" aria-labelledby="bio-title">
+        <h2 id="bio-title">About</h2>
+        <p>
+          I am completing my M.Sc. in Robotics, Cognition and Intelligence at the Technical University of Munich,
+          where my work sits at the intersection of robot learning, imitation learning, reinforcement learning,
+          world models, and generalizable robotic manipulation.
+        </p>
+        <p>
+          My core project is <strong>PACE</strong>, developed across Guided Research and my Master's Thesis. PACE studies
+          cross-embodiment robot manipulation through world-model-based collective imitation learning, with a focus
+          on trajectory-based task representations, predictive latent space, and zero-shot sim-to-real policy
+          transfer.
+        </p>
+        <p>
+          I also work as a Research Assistant in the TUM Cyber-Physical Systems Group on action-constrained
+          reinforcement learning and safety-related prediction tools. More broadly, I am interested in
+          world-action models and predictive representations for embodied agents: models that connect perception,
+          action, and future physical outcomes so policies can generalize across tasks, embodiments, and environments
+          while remaining feasible on real robot systems.
+        </p>
+      </section>
+
+      <section id="news" class="section news" aria-labelledby="news-title">
+        <h2 id="news-title">News</h2>
+        <ul>
+          <!-- <li><time>Feb. 2026</time> PACE manuscript submitted to IROS 2026.</li> -->
+          <li><time>Oct. 2025</time> Started research assistant work on action-constrained reinforcement learning at TUM CPS.</li>
+          <li><time>Apr. 2025</time> Started PACE as Guided Research / Master's Thesis work on cross-embodiment manipulation.</li>
+          <li><time>Jun. 2024</time> Started research assistant work on set-based motion prediction and safety verification at TUM CPS.</li>
+        </ul>
+      </section>
+
+      <section id="research" class="section" aria-labelledby="research-title">
+        <h2 id="research-title">Research</h2>
+
+        <p class="interest-intro">
+          Research interests: world-action models, robot learning with RL/IL, predictive representations,
+          cross-embodiment manipulation, sim-to-real transfer, and feasible policy learning.
+        </p>
+        <div class="interest-list" aria-label="Research interests">
+          <article>
+            <h3>World-Action Models and Predictive Representations</h3>
+            <p>Learning compact models that connect perception, action, and future physical outcomes.</p>
+          </article>
+          <article>
+            <h3>Action-Constrained Reinforcement Learning</h3>
+            <p>Policy learning methods that respect state-dependent feasible action sets during training and execution.</p>
+          </article>
+        </div>
+
+        <article class="research-item research-featured">
+          <figure class="research-media">
+            <img src="images/overview.jpg" alt="PACE project placeholder">
+          </figure>
+          <div class="research-copy">
+            <p class="item-meta">Guided Research + Master's Thesis, TUM &middot; Apr. 2025 - Feb. 2026</p>
+            <h3>PACE: Predictive Adaptation for Collective Embodiments Learning</h3>
+            <p class="keyword-row">
+              <span>world-action models</span>
+              <span>collective imitation learning</span>
+              <span>sim-to-real transfer</span>
+            </p>
+            <p>
+              PACE studies cross-embodiment robot manipulation, world-model-based collective imitation learning,
+              and zero-shot sim-to-real policy transfer.
+            </p>
+            <p>
+              The project studies generalizable manipulation across heterogeneous robot embodiments,
+              with simulation evaluation and real KUKA iiwa validation.
+            </p>
+            <p class="publication-note">Manuscript submitted to IROS 2026. Sole first author.</p>
+            <p class="item-links">
+              <a href="data/PACE-manuscript.pdf">Manuscript</a>
+              <!-- TODO: Replace with project page when public. -->
+              / <a href="#">Project page</a>
+              <!-- TODO: Replace with code repository when public. -->
+              / <a href="#">Code</a>
+            </p>
+          </div>
+        </article>
+
+        <article class="research-item">
+          <figure class="research-media small-media">
+            <img src="images/ACORL.png" alt="Conceptual illustration of action-constrained reinforcement learning">
+            <figcaption>Conceptual illustration</figcaption>
+          </figure>
+          <div class="research-copy">
+            <p class="item-meta">Research Assistant, TUM Cyber-Physical Systems Group &middot; Oct. 2025 - Present</p>
+            <h3>ACORL: Action-Constrained Reinforcement Learning</h3>
+            <p class="keyword-row">
+              <span>reinforcement learning</span>
+              <span>state-dependent action constraints</span>
+              <span>safe policy optimization</span>
+            </p>
+            <p>
+              ACORL studies state-dependent action constraints, safe policy optimization, JAX-based RL benchmarking,
+              and truncated-distribution policies for feasible action sampling.
+            </p>
+            <p>
+              The work includes benchmark environments and evaluation pipelines, and integration of truncated-distribution policy methods into the ACORL framework.
+            </p>
+            <p class="item-links">
+              <!-- TODO: Replace with paper/report link when public. -->
+              <a href="#">Paper / report</a>
+              <!-- TODO: Replace with code repository when public. -->
+              / <a href="#">Code</a>
+            </p>
+          </div>
+        </article>
+      </section>
+
+      <section id="projects" class="section" aria-labelledby="projects-title">
+        <h2 id="projects-title">Projects</h2>
+        <div class="course-projects">
+          <article>
+            <p class="item-meta">TUM Practical Course &middot; Oct. 2024 - Apr. 2025</p>
+            <h3>Autonomous Mobile Robots for Unstructured Environments</h3>
+            <p class="keyword-row">
+              <span>ROS 2</span>
+              <span>MoveIt Servo</span>
+              <span>collision-aware control</span>
+            </p>
+            <p>
+              Safe robot manipulation project on collision-aware robotic arm control in unstructured environments
+              using ROS 2 and MoveIt Servo.
+            </p>
+          </article>
+          <article>
+            <p class="item-meta">TUM Practical Course &middot; Apr. 2024 - Oct. 2024</p>
+            <h3>Simulation-Based Machine Learning in Robotics</h3>
+            <p class="keyword-row">
+              <span>reinforcement learning</span>
+              <span>KUKA grasping</span>
+              <span>Unity-Python pipeline</span>
+            </p>
+            <p>
+              Simulation-based reinforcement learning project for collision-aware KUKA grasping control with
+              Unity-Python training and evaluation pipelines.
+            </p>
+          </article>
+        </div>
+      </section>
+
+      <section id="experience" class="section split" aria-labelledby="experience-title">
+        <div>
+          <h2 id="experience-title">Experience</h2>
+          <div class="timeline">
+            <article>
+              <time>Apr. 2025 - Feb. 2026</time>
+              <h3>Graduate Researcher / Master's Thesis Student, TUM</h3>
+              <p>PACE: cross-embodiment manipulation and world-model-based collective imitation learning.</p>
+            </article>
+            <article>
+              <time>Jun. 2024 - Present</time>
+              <h3>Research Assistant, TUM Cyber-Physical Systems Group</h3>
+              <p>
+                ACORL and SONIA. SONIA work: set-based motion prediction and safety verification for dynamic agents,
+                including 3D intersection, collision checking, and CommonRoad interface extensions.
+              </p>
+            </article>
+            <article>
+              <time>Apr. 2023 - Oct. 2023</time>
+              <h3>Intern, Mercedes-Benz Group AG</h3>
+              <p>Industrial robot simulation, offline programming, and digitalization for industrial robots.</p>
+            </article>
+            <article>
+              <time>Apr. 2024 - Apr. 2025</time>
+              <h3>Selected Robotics Course Projects, TUM</h3>
+              <p>ROS 2 / MoveIt Servo and simulation-based RL for KUKA grasping.</p>
+            </article>
+          </div>
+        </div>
+
+        <div>
+          <h2>Education</h2>
+          <div class="timeline compact">
+            <article>
+              <time>Oct. 2023 - Present</time>
+              <h3>M.Sc. Robotics, Cognition and Intelligence</h3>
+              <p>Technical University of Munich. Focus: reinforcement learning, imitation learning, and world models.</p>
+            </article>
+            <article>
+              <time>Sept. 2022 - Sept. 2023</time>
+              <h3>B.Sc. Mechatronics</h3>
+              <p>Technical University Aschaffenburg. Exchange semester in the fourth academic year.</p>
+            </article>
+            <article>
+              <time>Sept. 2019 - Sept. 2023</time>
+              <h3>B.Sc. Mechatronics</h3>
+              <p>Tongji University. Chinese-German double degree.</p>
+            </article>
+          </div>
+        </div>
+      </section>
+
+      <footer class="footer">
+        <p>
+          Website adapted from Jon Barron's public academic homepage template. Last updated May 2026.
+        </p>
+      </footer>
+    </main>
+  </body>
+</html>
