@@ -50,7 +50,8 @@
         ],
         "subjectOf": {
           "@type": "ScholarlyArticle",
-          "name": "PACE: Predictive Adaptation for Collective Embodiments Learning",
+          "name": "Collective Learning for Unified Robotic Manipulation via Predictive Dynamics Adaptation",
+          "description": "PACE is a two-stage collective learning framework that separates shared task-space intent from embodiment-dependent transition dynamics for cross-embodiment robot manipulation.",
           "author": [
             { "@type": "Person", "name": "Shaocheng Liu" },
             { "@type": "Person", "name": "Yuan Meng" },
@@ -114,17 +115,17 @@
           world models, and generalizable robotic manipulation.
         </p>
         <p>
-          My core project is <strong>PACE</strong>, developed across Guided Research and my Master's Thesis. PACE studies
-          cross-embodiment robot manipulation through world-model-based collective imitation learning, with a focus
-          on trajectory-based task representations, predictive latent space, and zero-shot sim-to-real policy
-          transfer.
+          My core project is <strong>PACE</strong>, developed across Guided Research and my Master's Thesis and accepted
+          at IROS 2026. PACE is a two-stage collective learning framework for state-based Cartesian manipulation across
+          heterogeneous robot embodiments. It separates shared task-space intent from embodiment-dependent transition
+          dynamics through in-context trajectory encoding and a predictive dynamics adapter.
         </p>
         <p>
           I also work as a Research Assistant in the TUM Cyber-Physical Systems Group on action-constrained
           reinforcement learning and safety-related prediction tools. More broadly, I am interested in
-          world-action models and predictive representations for embodied agents: models that connect perception,
-          action, and future physical outcomes so policies can generalize across tasks, embodiments, and environments
-          while remaining feasible on real robot systems.
+          world-action models and predictive representations for embodied agents: models that connect state, action,
+          and future physical transitions so policies can generalize across tasks, embodiments, and environments while
+          remaining feasible on real robot systems.
         </p>
       </section>
 
@@ -141,14 +142,18 @@
       <section id="publications" class="section publications" aria-labelledby="publications-title">
         <h2 id="publications-title">Publications</h2>
         <article class="publication-item">
-          <h3>PACE: Predictive Adaptation for Collective Embodiments Learning</h3>
-          <p class="authors"><strong>Shaocheng Liu*</strong>, Yuan Meng, Zhenshan Bing, Alois Knoll</p>
+          <h3>Collective Learning for Unified Robotic Manipulation via Predictive Dynamics Adaptation</h3>
+          <p class="authors"><strong>Shaocheng Liu</strong>, Yuan Meng, Zhenshan Bing<sup>&dagger;</sup>, Alois Knoll</p>
           <p>
             <em>IEEE/RSJ International Conference on Intelligent Robots and Systems (IROS)</em>, 2026.
           </p>
-          <p class="publication-note">* First author.</p>
+          <p>
+            A two-stage collective learning framework that separates shared task intent from embodiment-dependent
+            transition dynamics for cross-embodiment manipulation.
+          </p>
+          <p class="publication-note"><sup>&dagger;</sup> Corresponding author: Zhenshan Bing.</p>
           <p class="item-links">
-            <a href="data/PACE-manuscript.pdf">PDF</a>
+            <a href="data/PACE-IROS-2026.pdf">PDF</a>
             <!-- TODO: Replace with official IEEE / arXiv / project page link when available. -->
             / <a href="#">Official link</a>
           </p>
@@ -175,27 +180,29 @@
 
         <article class="research-item research-featured">
           <figure class="research-media">
-            <img src="images/overview.jpg" alt="PACE project placeholder">
+            <img src="images/overview.jpg" alt="Overview of the PACE collective learning framework and zero-shot generalization">
           </figure>
           <div class="research-copy">
             <p class="item-meta">Guided Research + Master's Thesis, TUM &middot; Apr. 2025 - Feb. 2026</p>
             <h3>PACE: Predictive Adaptation for Collective Embodiments Learning</h3>
             <p class="keyword-row">
-              <span>world-action models</span>
-              <span>collective imitation learning</span>
-              <span>sim-to-real transfer</span>
+              <span>collective robot learning</span>
+              <span>predictive dynamics</span>
+              <span>cross-embodiment transfer</span>
             </p>
             <p>
-              PACE studies cross-embodiment robot manipulation, world-model-based collective imitation learning,
-              and zero-shot sim-to-real policy transfer.
+              PACE learns a collective policy for state-based Cartesian manipulation across heterogeneous robot
+              embodiments by separating task-level context from embodiment-dependent transition behavior.
             </p>
             <p>
-              The project studies generalizable manipulation across heterogeneous robot embodiments,
-              with simulation evaluation and real KUKA iiwa validation.
+              An in-context trajectory encoder distills task intent from collective data, while a predictive dynamics
+              adapter regularizes the latent state through transition and reward prediction. PACE achieved over 93%
+              average success across 90 simulated task-robot scenarios; zero-shot deployment on a physical KUKA iiwa
+              achieved 79.2% average success across six tasks without real-world fine-tuning.
             </p>
-            <p class="publication-note">Accepted to IROS 2026. Sole first author.</p>
+            <p class="publication-note">Accepted to IROS 2026.</p>
             <p class="item-links">
-              <a href="data/PACE-manuscript.pdf">PDF</a>
+              <a href="data/PACE-IROS-2026.pdf">PDF</a>
               <!-- TODO: Replace with project page when public. -->
               / <a href="#">Project page</a>
               <!-- TODO: Replace with code repository when public. -->
@@ -273,7 +280,7 @@
             <article>
               <time>Apr. 2025 - Feb. 2026</time>
               <h3>Graduate Researcher / Master's Thesis Student, TUM</h3>
-              <p>PACE: cross-embodiment manipulation and world-model-based collective imitation learning.</p>
+              <p>PACE: cross-embodiment collective manipulation learning with predictive dynamics adaptation.</p>
             </article>
             <article>
               <time>Jun. 2024 - Present</time>
@@ -320,7 +327,7 @@
 
       <footer class="footer">
         <p>
-          Website adapted from Jon Barron's public academic homepage template. Last updated Jun. 2026.
+          Website adapted from Jon Barron's public academic homepage template. Last updated Aug. 2026.
         </p>
       </footer>
     </main>
